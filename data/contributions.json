@@ -1,42 +1,7 @@
 {
  "usuario": "joaolopest",
- "total": 2189,
+ "total": 2190,
  "dias": [
-  {
-   "data": "2025-11-23",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-24",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-25",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-26",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-27",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-28",
-   "nivel": 0,
-   "contagem": 0
-  },
-  {
-   "data": "2025-11-29",
-   "nivel": 0,
-   "contagem": 0
-  },
   {
    "data": "2025-11-30",
    "nivel": 0,
@@ -1854,6 +1819,11 @@
   },
   {
    "data": "2026-11-28",
+   "nivel": 1,
+   "contagem": 1
+  },
+  {
+   "data": "2026-11-29",
    "nivel": 0,
    "contagem": 0
   }
