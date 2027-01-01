@@ -1,6 +1,6 @@
 {
  "usuario": "joaolopest",
- "total": 3031,
+ "total": 3039,
  "dias": [
   {
    "data": "2025-12-28",
@@ -1845,7 +1845,12 @@
   {
    "data": "2026-12-31",
    "nivel": 1,
-   "contagem": 8
+   "contagem": 16
+  },
+  {
+   "data": "2027-01-01",
+   "nivel": 0,
+   "contagem": 0
   }
  ]
 }
